@@ -1,8 +1,10 @@
 # main.py
-from mitmproxy.tools.main import mitmdump
+import os
 import sys
 
 if __name__ == "__main__":
-    # معادل همان دستور mitmdump --mode regular --listen-port 8080
-    sys.argv = ["mitmdump", "--mode", "regular", "--listen-port", "8080"]
-    mitmdump()
+    # معادل دستور python3 -m pyproxy
+    sys.argv = ["pyproxy"]
+    
+    # اجرای ماژول pyproxy به عنوان برنامه اصلی
+    os.system("python3 -m pyproxy")
